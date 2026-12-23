@@ -1,0 +1,19 @@
+[data-testid="stSidebar"] { min-width: 335px; border-right: 1px solid #e2e9f3; }
+[data-testid="stSidebarUserContent"] { padding-top: 1.4rem; }
+[data-testid="stMainBlockContainer"] { max-width: 1050px; padding-top: 3.4rem; }
+[data-testid="stChatMessage"] { padding: 1.15rem; border: 1px solid #e6ebf4; background: white; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) { background: #eef4ff; }
+[data-testid="stChatInput"] { border: 1px solid #d4dfee; border-radius: 16px; }
+[data-testid="stFileUploaderDropzone"] { border: 1px dashed #a9bbd4; background: white; }
+.brand { display:flex; align-items:center; gap:12px; font-size:19px; font-weight:700; margin: 8px 0 18px; }
+.brand b { color:white; background:#215de5; border-radius:13px; padding:8px 13px; font-size:23px; }
+.brand small { display:block; font-size:12px; font-weight:500; color:#627492; letter-spacing:.4px; }
+.welcome { margin:clamp(25px,8vh,105px) 0 6px; }
+.welcome span { display:inline-block; background:#edf4ff; color:#215de5; font-size:34px; border-radius:18px; padding:4px 16px; }
+.welcome h2 { font-size:27px; font-weight:650; padding-bottom:0; }
+[data-testid="stFileUploaderDropzone"] button p { font-size:0; }
+[data-testid="stFileUploaderDropzone"] button p::after { content:"选择文件"; font-size:14px; }
+[data-testid="stFileUploaderDropzone"] small { display:none; }
+h1 { font-size:1.85rem !important; }
+hr { margin: 0.45rem 0 !important; }
+@media (max-width:600px) { [data-testid="stSidebar"] { min-width: 0; } }

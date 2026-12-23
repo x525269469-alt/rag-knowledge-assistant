@@ -1,0 +1,21 @@
+.venv/
+.env
+.env.*
+!.env.example
+data/
+models/
+cache/
+logs/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.pytest_cache/
+
+# Local notes and build outputs
+docs/*.md
+!docs/测试结果.md
+!docs/项目技术原理说明.md
+!docs/项目源码阅读指南.md
+dist/
+.vscode/
+.idea/
