@@ -4,6 +4,10 @@
 
 **Python 3.12 · LangChain · Chroma · BGE · ONNX Runtime · Streamlit**
 
+[下载 v1.0.0 源码](https://github.com/x525269469-alt/rag-knowledge-assistant/releases/tag/v1.0.0) · [模拟资料](examples/) · [测试记录](docs/测试结果.md) · [源码导读](docs/项目源码阅读指南.md)
+
+**体验引用溯源**　先问「故障码 E17 表示什么？」，展开来源并核对手册第 2 页。再问「员工年终奖金是多少？」，观察系统在缺少依据时如何处理。两次检索均可离线完成，首次初始化需要联网。
+
 ![在飞控手册第 2 页查到 E17 故障原因和工单处理信息](docs/retrieval.png)
 
 ## 用示例资料试一次
